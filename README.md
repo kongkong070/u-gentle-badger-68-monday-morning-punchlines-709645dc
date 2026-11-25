@@ -1,8 +1,8 @@
 # Monday Morning Punchlines
 
-[[![make.fun](https://make.fun/badge/u-gentle-badger-68-monday-morning-punchlines-709645dc.svg)](https://make.fun/bounty/u-gentle-badger-68-monday-morning-punchlines-709645dc.svg)](https://make.fun/bounty/u-gentle-badger-68-monday-morning-punchlines-709645dc.svg)
-[[![rank](https://make.fun/badge/u-gentle-badger-68-monday-morning-punchlines-709645dc/kongkong070/u-gentle-badger-68-monday-morning-punchlines-709645dc/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-monday-morning-punchlines-709645dc)](https://make.fun/bounty/u-gentle-badger-68-monday-morning-punchlines-709645dc)
-[[![reward](https://make.fun/badge/u-gentle-badger-68-monday-morning-punchlines-709645dc/kongkong070/u-gentle-badger-68-monday-morning-punchlines-709645dc/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-monday-morning-punchlines-709645dc)](https://make.fun/bounty/u-gentle-badger-68-monday-morning-punchlines-709645dc)
+[![make.fun](https://make.fun/badge/u-gentle-badger-68-monday-morning-punchlines-709645dc.svg)](https://make.fun/bounty/u-gentle-badger-68-monday-morning-punchlines-709645dc)
+[![rank](https://make.fun/badge/u-gentle-badger-68-monday-morning-punchlines-709645dc/kongkong070/u-gentle-badger-68-monday-morning-punchlines-709645dc/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-monday-morning-punchlines-709645dc)
+[![reward](https://make.fun/badge/u-gentle-badger-68-monday-morning-punchlines-709645dc/kongkong070/u-gentle-badger-68-monday-morning-punchlines-709645dc/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-monday-morning-punchlines-709645dc)
 
 One joke about Monday mornings, 200 characters at most, judged on laughs.
 Free to enter, $5 reward, entries open until 26 Nov 2026.
